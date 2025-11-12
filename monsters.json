@@ -1,0 +1,6 @@
+[
+  {"stage":1,"data":{"name": "Slime", "hp": 60, "attack": 3, "defense": 1,"mana":0,"agility":1}},
+  {"stage":2,"data":{"name": "Goblin", "hp": 80, "attack": 5, "defense": 4,"mana":0,"agility":15}},
+  {"stage":3,"data":{"name": "Orc", "hp": 125, "attack": 15, "defense": 10,"mana":20,"agility":9}},
+  {"stage":4,"data":{"name": "Troll", "hp": 160, "attack": 30, "defense": 20,"mana":25,"agility":8}}
+]

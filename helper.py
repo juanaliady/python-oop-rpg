@@ -1,0 +1,2 @@
+def inputHelper():
+    pass
